@@ -4,7 +4,7 @@ OUTPUT_FILE = "rust_umod.zip"
 TARGET_DIR = "rustds"
 
 async def download_oxide():
-    url = f"https://umod.org/games/rust/download?tag=public"
+    url = f"https://github.com/OxideMod/Oxide.Rust/releases/latest/download/Oxide.Rust.zip"
 
     async with aiohttp.ClientSession() as session:
         async with session.get(url) as resp:
